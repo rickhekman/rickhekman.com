@@ -1,2 +1,1 @@
-# Rick Hekman, Creative Developer
-
+#
